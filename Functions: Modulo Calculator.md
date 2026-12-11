@@ -11,9 +11,14 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
-
-Add code Here
-
+```
+def result(a,b):
+  print(a%b)
+a = int(input())
+b = int(input())
+result(a,b)
+```
 ## Output
+<img width="990" height="188" alt="image" src="https://github.com/user-attachments/assets/1514fd73-4fb9-42dc-bf2a-ab764d8113af" />
 
 ## Result
